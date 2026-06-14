@@ -1,0 +1,23 @@
+[project]
+name = "iris-spectral"
+version = "0.1.0"
+description = "An openeo wrapper to download the Copernicus images in an extension adapted to a region of interest."
+readme = "README.md"
+authors = [
+    { name = "Vivaldo García", email = "VivaldoGP27@hotmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.11.19,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.0",
+    "pytest-mock>=3.15.1",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+]
